@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script>
+  var typeSwitch = new Typed(".role", {
+  strings: ["Frontend Developer", "Web Designer", "Software Engineer", "Coder"],
+  typeSpeed: 50,
+  backSpeed: 50,
+  backDelay: 1000,
+  loop: true,
+  showCursor: false,
+});
+</script>
+
+
+  <!-- Custom theme -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bgMain: "#1e1e1e",
+            bgCard: "#2a2a2a",
+            accent: "#FFBF00",
+            textMain: "#a0a0a0",
+            textLight: "#e0e0e0",
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body class="bg-bgMain text-textMain font-sans overflow-x-hidden">
+
+  <div class="w-full mx-auto  gap-12 px-6 py-10 flex justify-center">
+    
+    <!-- SIDEBAR -->
+    <div class="bg-bgCard border border-accent rounded-2xl p-10 sticky top-10 h-[90vh] overflow-y-auto md:static md:h-auto w-[25vw]">
+
+      <!-- Profile -->
+      <div class="text-center">
+        <img src="./assests/Debasish.jpeg"
+             class="w-32 h-32 mx-auto rounded-full border border-accent" />
+
+        <h2 class="text-xl font-bold text-textLight mt-4">
+          Debasish Ghosh
+        </h2>
+
+        <span class="role inline-block mt-4 px-3 py-2 text-sm font-semibold
+                     bg-bgMain border border-accent rounded-lg text-accent min-h-36px">
+          Web Developer
+        </span>
+      </div>
+
+      <div class="mt-8 border-t-2 border-accent pt-4 space-y-4">
+        <!-- Contact section -->
+        <div>
+          <h3 class="text-sm">Email</h3>
+          <a href="mailto:ghoshsuman1435@gmail.com"
+             class="text-textLight block">
+             ghoshsuman1435@gmail.com
+          </a>
+        </div>
+
+        <div>
+          <h3 class="text-sm">Phone</h3>
+          <a href="tel:9749419244" class="text-textLight block">
+            9749419244
+          </a>
+        </div>
+
+        <div>
+          <h3 class="text-sm">Location</h3>
+          <p class="text-textLight">
+            Salboni, Paschim Medinipur
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-10 border-t-2 border-accent pt-10 flex justify-center gap-4">
+        <a href="https://github.com/Debasishghosh24" target="_blank">
+          <img src="https://simpleicons.org/icons/github.svg"
+               class="w-8 h-8 invert opacity-70 hover:opacity-100 transition" />
+        </a>
+
+        <a href="https://www.linkedin.com/in/debasish-ghosh-7a4815253/" target="_blank">
+          <img src="https://www.svgrepo.com/show/299484/linkedin.svg"
+               class="w-8 h-8 invert opacity-70 hover:opacity-100 transition" />
+        </a>
+      </div>
+
+      <div class="mt-14 text-center">
+        <a href="./assests/res.pdf" target="_blank"
+           class="inline-block px-6 py-3 border border-accent text-accent
+                  rounded-md hover:bg-accent hover:text-bgMain transition">
+          Download CV
+        </a>
+      </div>
+
+    </div>
+    
+
+    <!-- MAIN CONTENT -->
+    <div class="bg-bgCard border border-accent rounded-2xl p-10 w-[60vw]">
+
+      <!-- Navigation -->
+      <nav class="flex justify-end gap-6 border-b border-accent pb-4 mb-10
+                  md:justify-center md:flex-wrap">
+        <a href="#about" class="text-accent">About</a>
+        <a href="#skills" class="hover:text-accent">Skills</a>
+        <a href="#Education" class="hover:text-accent">Education</a>
+        <a href="#Experience" class="hover:text-accent">Experience</a>
+      </nav>
+
+      <!-- Section -->
+      <section id="about" class="mb-10">
+        <h2 class="text-3xl text-textLight font-semibold">About Me</h2>
+        <div class="w-10 h-1 bg-accent my-2"></div>
+        <p class="text-justify">
+          Enthusiastic and detail-oriented Computer Science student with a strong foundation in software development,
+          algorithms, and data structures. Proficient in various programming languages including Python, Java, and C++,
+          with hands-on experience in web development, database management, and software engineering. Eager to apply
+          academic knowledge and technical skills in real-world projects. Demonstrated ability to work effectively both
+          independently and in teams, with a passion for problem-solving and a commitment to continuous learning in
+          the fast-evolving tech industry. Seeking internship opportunities to gain practical experience and contribute to
+          innovative technology solutions.
+        </p>
+      </section>
+    <section id="skills">
+  <h2 class="text-3xl text-textLight font-semibold">Skills</h2>
+  <div class="w-10 h-1 bg-accent my-2"></div>
+
+  <div class="grid grid-cols-5 gap-6 mt-6
+              lg:grid-cols-3
+              sm:grid-cols-2">
+
+    <div class="bg-bgMain border-2 border-accent rounded-lg p-6 text-center
+                hover:scale-110 transition">
+      <img src="https://simpleicons.org/icons/html5.svg"
+           class="w-12 h-12 mx-auto mb-2 invert" />
+      <h3>HTML5</h3>
+    </div>
+    <div class="bg-bgMain border-2 border-accent rounded-lg p-6 text-center
+                hover:scale-110 transition">
+      <img src="https://simpleicons.org/icons/css.svg"
+           class="w-12 h-12 mx-auto mb-2 invert" />
+      <h3>CSS</h3>
+    </div>
+    <div class="bg-bgMain border-2 border-accent rounded-lg p-6 text-center
+                hover:scale-110 transition">
+      <img src="https://simpleicons.org/icons/javascript.svg"
+           class="w-12 h-12 mx-auto mb-2 invert" />
+      <h3>javascript</h3>
+    </div>
+    <div class="bg-bgMain border-2 border-accent rounded-lg p-6 text-center
+                hover:scale-110 transition">
+      <img src="https://simpleicons.org/icons/react.svg"
+           class="w-12 h-12 mx-auto mb-2 invert" />
+      <h3>React</h3>
+    </div>
+    <div class="bg-bgMain border-2 border-accent rounded-lg p-6 text-center
+                hover:scale-110 transition">
+      <img src="https://simpleicons.org/icons/git.svg"
+           class="w-12 h-12 mx-auto mb-2 invert" />
+      <h3>Git & Github</h3>
+    </div>
+
+  </div>
+</section>
+
+    </div>
+    
+
+  </div>
+
+</body>
+</html>
